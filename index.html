@@ -3,313 +3,272 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bablu Kumar — Video Editor</title>
-<meta name="description" content="Bablu Kumar, video editor from Patna, India. Short-form, talking-head and educational videos with strong hooks, captions, motion graphics and sound design.">
+<title>VISUALFORM STUDIO | Premium Video Editing for Creators & Brands</title>
+<meta name="description" content="VISUALFORM STUDIO creates engaging video content for creators, personal brands, educators, and businesses. Explore our video editing portfolio and get in touch for worldwide collaborations.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="VISUALFORM STUDIO | Premium Video Editing for Creators & Brands">
+<meta property="og:description" content="Premium video editing for creators, brands, and businesses that want to stand out.">
+<meta property="og:image" content="https://res.cloudinary.com/ms2bjc3r/image/upload/v1796500151/file_00000000c5e08208bb5fdc564ceeff89.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0b0c'/%3E%3Ctext x='32' y='43' font-size='34' text-anchor='middle' fill='%23c9a45c' font-family='Georgia,serif'%3EV%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#09090B;--card:#121216;--line:#26262c;--or:#FF633D;--tx:#fff;--mu:#a1a1aa}
+:root{--bg:#0b0b0c;--panel:#141416;--line:#26262a;--text:#f4f1ea;--mute:#9a978f;--gold:#c9a45c;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Poppins',system-ui,-apple-system,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{background:var(--bg);color:var(--tx);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6;overflow-x:hidden}
-body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(600px 500px at 85% 8%,rgba(255,99,61,.18),transparent 70%),radial-gradient(500px 400px at 0% 60%,rgba(255,99,61,.08),transparent 70%)}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--text);font:400 15.5px/1.75 var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img,video{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
-section{padding:96px 0}
-h1,h2,h3{font-weight:900;line-height:1.05;letter-spacing:-.03em}
-h2{font-size:clamp(2rem,5vw,3.6rem);margin-bottom:16px}
-.eyebrow{color:var(--or);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;margin-bottom:14px;display:block}
-.or{color:var(--or)}
-.lead{color:var(--mu);max-width:640px;font-size:1.08rem}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;font-weight:600;border:1px solid var(--line);background:transparent;color:var(--tx);cursor:pointer;font:inherit;font-weight:600;transition:.25s}
-.btn:hover{border-color:var(--or);color:var(--or);transform:translateY(-2px)}
-.btn.pri{background:var(--or);border-color:var(--or);color:#fff}
-.btn.pri:hover{background:#ff7a5a;color:#fff;box-shadow:0 8px 30px rgba(255,99,61,.35)}
-:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+section{padding:88px 0}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.1}
+h2{font-size:clamp(32px,6vw,52px);margin-bottom:14px}
+.eyebrow{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:16px;display:block}
+.lead{color:var(--mute);max-width:620px}
+.head{margin-bottom:48px}
 /* nav */
-nav{position:sticky;top:0;z-index:50;background:rgba(9,9,11,.8);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
-.logo{font-weight:900;font-size:1.2rem;letter-spacing:-.02em}
-.logo span{color:var(--or)}
-.links{display:flex;align-items:center;gap:28px;font-size:.95rem;color:var(--mu)}
-.links a:not(.btn):hover{color:#fff}
-.links .btn{min-height:40px;padding:0 20px;color:#fff}
-.burger{display:none;background:none;border:1px solid var(--line);color:#fff;width:44px;height:44px;border-radius:12px;font-size:1.3rem;cursor:pointer}
+header{position:fixed;inset:0 0 auto;z-index:50;background:rgba(11,11,12,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:var(--serif);font-size:20px;letter-spacing:.18em;font-weight:600}
+.logo span{color:var(--gold)}
+nav ul{display:flex;gap:28px;list-style:none;font-size:13px;letter-spacing:.08em}
+nav a{color:var(--mute);transition:color .2s}nav a:hover{color:var(--text)}
+.burger{display:none;background:none;border:0;color:var(--text);width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:22px;height:1px;background:currentColor;margin:6px auto;transition:.25s}
+.burger[aria-expanded=true] span:first-child{transform:translateY(3.5px) rotate(45deg)}
+.burger[aria-expanded=true] span:last-child{transform:translateY(-3.5px) rotate(-45deg)}
+@media(max-width:960px){.burger{display:block}
+nav ul{position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);max-height:0;overflow:hidden;transition:max-height .3s}
+nav ul.open{max-height:420px}nav li a{display:block;padding:16px 20px;font-size:15px}}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--line);color:var(--text);transition:.25s;cursor:pointer;background:none;font-family:inherit}
+.btn:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-2px)}
+.btn.gold{background:var(--gold);color:#111;border-color:var(--gold);font-weight:500}
+.btn.gold:hover{background:#d8b574;color:#111}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
 /* hero */
-.hero{padding:72px 0 96px}
-.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
-h1{font-size:clamp(2.5rem,6.2vw,5rem)}
-.hero p{color:var(--mu);margin:24px 0 32px;max-width:540px;font-size:1.08rem}
-.cta{display:flex;gap:14px;flex-wrap:wrap}
-.vcard{position:relative;aspect-ratio:9/16;max-height:620px;margin:0 auto;width:100%;max-width:350px;border-radius:32px;overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 30px 90px rgba(255,99,61,.22)}
-.vcard video{width:100%;height:100%;object-fit:cover;display:block}
-.ctl{position:absolute;right:14px;bottom:14px;width:46px;height:46px;border-radius:50%;border:0;background:rgba(0,0,0,.65);color:#fff;font-size:1.2rem;cursor:pointer;backdrop-filter:blur(6px)}
-.ctl:hover{background:var(--or)}
-.bigplay{position:absolute;inset:0;margin:auto;width:76px;height:76px;border-radius:50%;border:0;background:var(--or);color:#fff;font-size:1.8rem;cursor:pointer;display:none;box-shadow:0 0 0 10px rgba(255,99,61,.25)}
-/* about */
-.about .box{border:1px solid var(--line);background:var(--card);border-radius:32px;padding:clamp(28px,5vw,64px)}
-.about .meta{margin-top:28px;color:var(--mu);font-size:.95rem}
+.hero{min-height:100svh;display:flex;align-items:center;padding:110px 0 70px;background:radial-gradient(600px 400px at 80% 30%,rgba(201,164,92,.08),transparent)}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center}
+.avail{display:inline-flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.22em;color:var(--gold);border:1px solid var(--line);padding:8px 16px;margin-bottom:28px}
+.avail i{width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.hero h1{font-size:clamp(44px,9vw,92px);margin-bottom:22px}
+.hero h1 em{color:var(--gold);font-style:italic}
+.hero p{color:var(--mute);max-width:520px;margin-bottom:14px}
+.hero .btns{margin-top:30px}
+.portrait{justify-self:center;width:min(360px,80%);aspect-ratio:4/5;border:1px solid var(--gold);padding:10px;border-radius:200px 200px 24px 24px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:center top;border-radius:190px 190px 16px 16px;background:var(--panel)}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr;gap:40px}.portrait{order:-1;width:min(240px,65%)}}
+/* video */
+.vcard{background:var(--panel);border:1px solid var(--line);padding:10px;transition:.3s;position:relative}
+.vcard:hover{border-color:rgba(201,164,92,.6);transform:translateY(-4px)}
+.vbox{position:relative;background:#000;width:100%}
+.vbox.h{aspect-ratio:16/9}.vbox.v{aspect-ratio:9/16}
+.vbox video{width:100%;height:100%;object-fit:contain;background:#000}
+.vstate{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;font-size:12px;letter-spacing:.1em;color:var(--mute);pointer-events:none;padding:16px;background:rgba(0,0,0,.55);transition:opacity .3s}
+.vstate.hide{opacity:0}
+.vstate.err{pointer-events:auto;color:#d9a3a3;flex-direction:column;gap:12px}
+.vstate a{color:var(--gold);text-decoration:underline}
+.tag{display:flex;justify-content:space-between;font-size:11px;letter-spacing:.2em;color:var(--mute);padding:12px 4px 4px}
+.tag b{color:var(--gold);font-weight:400}
+.sub{font-family:var(--serif);font-size:26px;margin:56px 0 22px;display:flex;align-items:center;gap:16px}
+.sub:after{content:"";flex:1;height:1px;background:var(--line)}
+.sub:first-of-type{margin-top:0}
+.feat{max-width:980px;margin-inline:auto}
+.grid9{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+@media(max-width:1000px){.grid9{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:720px){.grid9{grid-template-columns:repeat(2,1fr);gap:12px}.vcard{padding:6px}.tag{font-size:10px}}
 /* services */
-.grid{display:grid;gap:18px}
-.g3{grid-template-columns:repeat(3,1fr)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px;transition:.3s}
-.card:hover{border-color:var(--or);transform:translateY(-5px);box-shadow:0 18px 50px rgba(255,99,61,.12)}
-.ico{width:52px;height:52px;border-radius:16px;background:rgba(255,99,61,.12);color:var(--or);display:grid;place-items:center;margin-bottom:20px;transition:.3s}
-.card:hover .ico{background:var(--or);color:#fff}
-.ico svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.card h3{font-size:1.2rem;letter-spacing:-.01em}
-.sh{margin-bottom:48px}
-/* work */
-.g6{grid-template-columns:repeat(3,1fr)}
-.proj{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;transition:.3s}
-.proj:hover{border-color:var(--or)}
-.pv{position:relative;aspect-ratio:9/16;background:#000}
-.pv video{width:100%;height:100%;object-fit:contain;display:block;background:#000}
-.st{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:20px;background:rgba(9,9,11,.85);font-size:.9rem;color:var(--mu);pointer-events:none}
-.st.on{display:flex}
-.st.err{color:#ff8a6b}
-.spin{width:34px;height:34px;border:3px solid var(--line);border-top-color:var(--or);border-radius:50%;animation:sp 1s linear infinite}
-@keyframes sp{to{transform:rotate(360deg)}}
-.pi{padding:18px 22px;display:flex;justify-content:space-between;align-items:center}
-.pi h3{font-size:1.05rem;letter-spacing:-.01em}
-.pi small{color:var(--or);font-weight:600}
-/* skills */
-.chips{display:flex;flex-wrap:wrap;gap:12px}
-.chip{padding:12px 22px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-weight:500;transition:.25s}
-.chip:hover{border-color:var(--or);color:var(--or)}
-.tools{margin-top:48px}
-.tools h3{font-size:1.4rem;margin-bottom:16px}
-.chip.t{border-color:var(--or);color:var(--or)}
-.toolgrid{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
-.tool{display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px 14px;transition:.3s}
-.tool:hover{border-color:var(--or);transform:translateY(-5px);box-shadow:0 18px 50px rgba(255,99,61,.12)}
-.tb{width:60px;height:60px;border-radius:18px;background:rgba(255,99,61,.12);color:var(--or);display:grid;place-items:center;transition:.3s;font-weight:900;font-size:1.4rem;letter-spacing:-.04em}
-.tb svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.tb.mono{border:2px solid currentColor;background:transparent}
-.tool:hover .tb{background:var(--or);color:#fff;border-color:var(--or)}
-.tn{font-weight:600;font-size:.98rem;line-height:1.3}
-@media(max-width:900px){.toolgrid{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:560px){.toolgrid{grid-template-columns:repeat(2,1fr)}}
-/* workflow */
-.g4{grid-template-columns:repeat(4,1fr);position:relative}
-.step{position:relative;padding-top:28px;border-top:2px solid var(--line)}
-.step::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--or);box-shadow:0 0 0 5px rgba(255,99,61,.2)}
-.step b{display:block;font-size:3rem;font-weight:900;color:var(--or);line-height:1;margin-bottom:12px}
-.step h3{font-size:1.3rem;margin-bottom:8px}
-.step p{color:var(--mu);font-size:.95rem}
+.sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.svc{background:var(--bg);padding:36px 30px;transition:background .3s}
+.svc:hover{background:var(--panel)}
+.svc svg{width:30px;height:30px;stroke:var(--gold);fill:none;stroke-width:1.2;margin-bottom:22px;transition:transform .3s}
+.svc:hover svg{transform:translateY(-3px)}
+.svc h3{font-size:24px;margin-bottom:8px}
+.svc p{color:var(--mute);font-size:14px}
+@media(max-width:900px){.sgrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.sgrid{grid-template-columns:1fr}}
+/* why / tools */
+.alt{background:#0f0f10;border-block:1px solid var(--line)}
+.why{display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px;list-style:none}
+.why li{padding:20px 0;border-bottom:1px solid var(--line);display:flex;gap:18px;align-items:baseline;font-size:17px}
+.why li:before{content:"◆";color:var(--gold);font-size:9px}
+@media(max-width:720px){.why{grid-template-columns:1fr}}
+.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.tcol{border:1px solid var(--line);padding:30px;background:var(--panel)}
+.tcol small{font-size:11px;letter-spacing:.24em;color:var(--gold);text-transform:uppercase;display:block;margin-bottom:18px}
+.tcol li{list-style:none;font-family:var(--serif);font-size:26px;padding:6px 0}
+@media(max-width:820px){.tools{grid-template-columns:1fr}}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
+.step{border-top:1px solid var(--gold);padding-top:22px}
+.step b{font-family:var(--serif);font-size:48px;color:var(--gold);font-weight:500;line-height:1;display:block;margin-bottom:14px}
+.step h3{font-size:20px;letter-spacing:.1em;margin-bottom:10px;font-family:var(--sans);font-weight:500;font-size:13px}
+.step p{color:var(--mute);font-size:14px}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+/* about */
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center}
+.about .portrait{width:min(340px,100%)}
+.about p{color:var(--mute);margin-bottom:18px}
+.about p:first-of-type{color:var(--text);font-size:18px}
+@media(max-width:820px){.about{grid-template-columns:1fr;gap:36px}.about .portrait{width:min(240px,65%)}}
 /* contact */
-.contact .box{text-align:center;border:1px solid var(--line);border-radius:36px;padding:clamp(36px,7vw,88px) 20px;background:radial-gradient(500px 300px at 50% 0,rgba(255,99,61,.2),transparent 70%),var(--card)}
-.contact .lead{margin:0 auto 32px}
-.contact .cta{justify-content:center}
-.info{margin-top:32px;color:var(--mu);font-size:.95rem}
-footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:var(--mu);font-size:.88rem}
-.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.contact{text-align:center}
+.contact .lead{margin:0 auto 36px}
+.contact .btns{justify-content:center}
+.cinfo{margin-top:40px;color:var(--mute);font-size:15px;display:grid;gap:6px}
+.cinfo a:hover{color:var(--gold)}
+footer{border-top:1px solid var(--line);padding:56px 0 36px}
+.fgrid{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
+footer p{color:var(--mute);font-size:14px;max-width:340px;margin-top:10px}
+.flinks{display:flex;gap:22px;font-size:13px;color:var(--mute);flex-wrap:wrap;align-items:flex-start}
+.flinks a:hover{color:var(--gold)}
+.copy{margin-top:40px;font-size:12px;color:var(--mute);letter-spacing:.06em}
+/* reveal */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}
 .rv.in{opacity:1;transform:none}
-@media(max-width:900px){
-.hero .wrap{grid-template-columns:1fr;gap:40px}
-.g3,.g6{grid-template-columns:repeat(2,1fr)}
-.g4{grid-template-columns:repeat(2,1fr);gap:36px 18px}
-.burger{display:block}
-.links{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 20px 20px}
-.links.open{display:flex}
-.links a:not(.btn){padding:14px 4px;border-bottom:1px solid var(--line)}
-.links .btn{margin-top:14px;min-height:48px}
-section{padding:72px 0}
-}
-@media(max-width:560px){
-.g3,.g6,.g4{grid-template-columns:1fr}
-.btn{width:100%}
-.cta{flex-direction:column}
-}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* --- v2 updates --- */
+nav a{font-weight:500}
+nav ul{gap:24px;font-size:12.5px}
+.btn,.btn.gold{font-weight:600}
+.tag,.tag b,.avail,.eyebrow,.vstate,.tcol small,.step h3{font-weight:500}
+.lead,.svc p,.step p,.hero p,.about p,.cinfo,footer p,.copy{font-weight:300}
+.about p:first-of-type,.why li,.flinks{font-weight:400}
+.hero .portrait{aspect-ratio:1/1;border-radius:50%;width:min(380px,78%);padding:8px;border:2px solid var(--gold);box-shadow:0 18px 50px rgba(0,0,0,.45),0 0 0 1px rgba(201,164,92,.15)}
+.hero .portrait img{border-radius:50%;object-fit:cover;object-position:center 20%}
+@media(max-width:820px){.hero .portrait{width:min(250px,68%)}}
+.vclick{position:absolute;inset:0;background:none;border:0;cursor:pointer;z-index:1}
+.sbadge{position:absolute;top:14px;left:14px;z-index:2;pointer-events:none;font-size:11px;font-weight:500;letter-spacing:.16em;padding:9px 14px;background:rgba(11,11,12,.72);backdrop-filter:blur(6px);border:1px solid var(--line);color:var(--text)}
+.sbadge.on{border-color:var(--gold);color:var(--gold)}
+.vctl{position:absolute;right:14px;bottom:14px;z-index:2;display:flex;gap:10px}
+.cbtn,.bigplay{border-radius:50%;background:rgba(11,11,12,.72);border:1px solid var(--gold);color:var(--gold);display:grid;place-items:center;cursor:pointer;transition:.2s}
+.cbtn{width:44px;height:44px}
+.cbtn:hover,.bigplay:hover{background:var(--gold);color:#111}
+.cbtn svg,.bigplay svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.bigplay{position:absolute;z-index:2;inset:0;margin:auto;width:78px;height:78px}
+.bigplay svg{width:30px;height:30px;fill:currentColor}
+.bigplay[hidden]{display:none}
+@media(max-width:560px){.sbadge{font-size:9px;top:8px;left:8px;padding:7px 10px;letter-spacing:.1em}.vctl{right:8px;bottom:8px}.bigplay{width:64px;height:64px}}
 </style>
 </head>
 <body>
-<nav>
-<div class="wrap">
-<a href="#top" class="logo">Bablu Kumar<span>.</span></a>
-<button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false">☰</button>
-<div class="links" id="links">
-<a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#workflow">Workflow</a>
-<a href="#contact" class="btn pri">Hire Me</a>
-</div>
-</div>
-</nav>
+<header><div class="wrap nav">
+<a href="#top" class="logo" aria-label="VISUALFORM STUDIO home">VISUAL<span>FORM</span></a>
+<nav aria-label="Primary"><ul id="menu">
+<li><a href="#work">Work</a></li><li><a href="#services">Services</a></li><li><a href="#approach">Approach</a></li><li><a href="#tools">Tools</a></li><li><a href="#process">Process</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li>
+</ul></nav>
+<button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+</div></header>
 
 <main id="top">
-<header class="hero">
-<div class="wrap">
+<section class="hero"><div class="wrap">
 <div>
-<h1>I Turn Raw Footage Into <span class="or">Scroll-Stopping</span> Videos.</h1>
-<p>I'm a video editor with 6–12 months of hands-on experience creating engaging short-form, talking-head and educational videos. I build every edit around a strong hook, clean pacing, motion graphics and sound design.</p>
-<div class="cta"><a href="#work" class="btn pri">View My Work</a><a href="#contact" class="btn">Let's Work Together</a></div>
+<div class="avail"><i></i>AVAILABLE FOR WORLDWIDE PROJECTS</div>
+<div class="logo" style="font-size:15px;margin-bottom:18px;color:var(--mute)">VISUAL<span>FORM</span> STUDIO</div>
+<h1>Your Vision.<br><em>Our Visual Craft.</em></h1>
+<p>Premium video editing for creators, brands, and businesses that want to stand out.</p>
+<p style="font-size:14px">I'm Bablu Kumar, a video editor helping content creators, educators, personal brands, and businesses turn raw footage into engaging content.</p>
+<div class="btns"><a class="btn gold" href="#work">View My Work</a><a class="btn" href="#contact">Let's Work Together</a></div>
 </div>
-<div class="vcard">
-<video id="heroVideo" muted loop playsinline autoplay preload="metadata" aria-label="Featured portfolio video"></video>
-<button class="bigplay" id="heroPlay" aria-label="Play video">▶</button>
-<button class="ctl" id="heroSound" aria-label="Turn sound on" aria-pressed="false">🔇</button>
-<div class="st" id="heroSt"><div class="spin"></div>Loading video…</div>
-</div>
-</div>
-</header>
+<div class="portrait"><img src="https://res.cloudinary.com/ms2bjc3r/image/upload/v1796500151/file_00000000c5e08208bb5fdc564ceeff89.png" alt="Bablu Kumar, video editor and founder of VISUALFORM STUDIO" width="720" height="900" fetchpriority="high"></div>
+</div></section>
 
-<section class="about" id="about">
-<div class="wrap rv"><div class="box">
-<span class="eyebrow">About</span>
-<h2>More Than Just <span class="or">Editing.</span></h2>
-<p class="lead">I'm Bablu Kumar, a video editor focused on helping creators, founders and brands turn raw footage into engaging content. I focus on strong hooks, storytelling, clean cuts, captions, motion graphics and sound design.</p>
-<p class="meta">📍 Patna, Bihar, India</p>
-</div></div>
-</section>
+<section id="work" class="alt"><div class="wrap">
+<div class="head rv"><span class="eyebrow">Selected Work</span><h2>Portfolio</h2><p class="lead">A selection of edits across landscape and vertical formats. Press play on any project.</p></div>
+<h3 class="sub rv">Landscape · 16:9</h3>
+<div class="feat rv" id="landscape"></div>
+<h3 class="sub rv">Vertical · 9:16</h3>
+<div class="grid9" id="vertical"></div>
+</div></section>
 
-<section id="services">
-<div class="wrap">
-<div class="sh rv"><span class="eyebrow">Services</span><h2>What I <span class="or">Do.</span></h2></div>
-<div class="grid g3" id="svc"></div>
-</div>
-</section>
+<section id="services"><div class="wrap">
+<div class="head rv"><span class="eyebrow">Services</span><h2>What I Do</h2></div>
+<div class="sgrid" id="sgrid"></div>
+</div></section>
 
-<section id="work">
-<div class="wrap">
-<div class="sh rv"><span class="eyebrow">My Work</span><h2>Selected <span class="or">Videos.</span></h2><p class="lead">Press play on any project. Only one video plays at a time.</p></div>
-<div class="grid g6" id="gallery"></div>
-</div>
-</section>
+<section id="approach" class="alt"><div class="wrap">
+<div class="head rv"><span class="eyebrow">Why VISUALFORM STUDIO</span><h2>My Working Approach</h2></div>
+<ul class="why rv">
+<li>Attention to detail</li><li>Clean and engaging edits</li><li>Focus on storytelling and audience retention</li><li>Smooth motion graphics</li><li>Professional communication</li><li>Revisions based on agreed project scope</li><li>Remote collaboration worldwide</li>
+</ul></div></section>
 
-<section id="skills">
-<div class="wrap rv">
-<span class="eyebrow">Skills</span><h2>Craft &amp; <span class="or">Tools.</span></h2>
-<div class="chips" id="skillList" style="margin-top:32px"></div>
-<div class="tools"><h3>Tools</h3><ul class="toolgrid">
-<li class="tool"><span class="tb" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7l8 5-8 5zM13 7l7 5-7 5z"/></svg></span><span class="tn">CapCut</span></li>
-<li class="tool"><span class="tb mono" aria-hidden="true">Pr</span><span class="tn">Adobe Premiere Pro</span></li>
-<li class="tool"><span class="tb mono" aria-hidden="true">Ae</span><span class="tn">Adobe After Effects</span></li>
-<li class="tool"><span class="tb" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4"/></svg></span><span class="tn">Claude</span></li>
-<li class="tool"><span class="tb" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.8 4.5v9L12 21l-7.8-4.5v-9z"/><circle cx="12" cy="12" r="2.5"/></svg></span><span class="tn">ChatGPT</span></li>
-</ul></div>
-</div>
-</section>
+<section id="tools"><div class="wrap">
+<div class="head rv"><span class="eyebrow">Tools & Software</span><h2>What I Work With</h2></div>
+<div class="tools rv">
+<div class="tcol"><small>Primary editing tool</small><ul><li>CapCut</li></ul></div>
+<div class="tcol"><small>Additional editing tools</small><ul><li>Adobe After Effects</li><li>Adobe Premiere Pro</li></ul></div>
+<div class="tcol"><small>AI tools</small><ul><li>Claude</li><li>ChatGPT</li></ul></div>
+</div></div></section>
 
-<section id="workflow">
-<div class="wrap">
-<div class="sh rv"><span class="eyebrow">Workflow</span><h2>How I <span class="or">Work.</span></h2></div>
-<div class="grid g4 rv">
-<div class="step"><b>01</b><h3>Understand</h3><p>Understand the audience, content and objective.</p></div>
-<div class="step"><b>02</b><h3>Plan</h3><p>Structure the video around a strong hook.</p></div>
-<div class="step"><b>03</b><h3>Edit</h3><p>Add clean cuts, captions, motion graphics and sound design.</p></div>
-<div class="step"><b>04</b><h3>Deliver</h3><p>Deliver polished, platform-ready videos.</p></div>
-</div>
-</div>
-</section>
+<section id="process" class="alt"><div class="wrap">
+<div class="head rv"><span class="eyebrow">Work Process</span><h2>How We Work Together</h2></div>
+<div class="steps rv">
+<div class="step"><b>01</b><h3>DISCOVERY</h3><p>Understand the client's goals, audience, editing style, and requirements.</p></div>
+<div class="step"><b>02</b><h3>REFERENCES & PLANNING</h3><p>Review reference videos, raw footage, and scripts.</p></div>
+<div class="step"><b>03</b><h3>EDITING & DELIVERY</h3><p>Create the video with suitable pacing, captions, sound design, and motion graphics.</p></div>
+<div class="step"><b>04</b><h3>FEEDBACK & FINAL DELIVERY</h3><p>Apply agreed revisions and deliver the final video.</p></div>
+</div></div></section>
 
-<section class="contact" id="contact">
-<div class="wrap rv"><div class="box">
-<span class="eyebrow">Contact</span>
-<h2>Let's Create Something <span class="or">That Stands Out.</span></h2>
-<p class="lead">Have a project in mind? Let's work together.</p>
-<div class="cta">
-<a class="btn pri" href="mailto:abablu12345z@gmail.com">Hire Me</a>
-<a class="btn" href="https://wa.me/919006608953" target="_blank" rel="noopener">WhatsApp</a>
-<a class="btn" href="mailto:abablu12345z@gmail.com">Email</a>
-<a class="btn" href="https://www.linkedin.com/in/bablu-kumar-9ba34a436" target="_blank" rel="noopener">LinkedIn</a>
-<a class="btn" href="https://www.instagram.com/bablu_302_kumar?evlk=MWF6bGVobnZhaGo4YQ==" target="_blank" rel="noopener">Instagram</a>
+<section id="about"><div class="wrap about">
+<div class="portrait rv"><img src="https://res.cloudinary.com/ms2bjc3r/image/upload/v1796500151/file_00000000c5e08208bb5fdc564ceeff89.png" alt="Portrait of Bablu Kumar, founder of VISUALFORM STUDIO" width="720" height="900" loading="lazy"></div>
+<div class="rv"><span class="eyebrow">About the Founder</span><h2>Meet the Editor Behind the Studio</h2>
+<p>I'm Bablu Kumar, a video editor and the founder of VISUALFORM STUDIO.</p>
+<p>I work on creating engaging video content for creators, educators, personal brands, and businesses.</p>
+<p>My focus is on combining storytelling, clean editing, motion graphics, and sound design to make content more engaging and visually appealing.</p>
+<p>I'm open to collaborating with clients worldwide and building long-term creative partnerships.</p></div>
+</div></section>
+
+<section id="contact" class="alt contact"><div class="wrap rv">
+<span class="eyebrow">Contact</span><h2>Have a Project in Mind?</h2>
+<p class="lead">Let's turn your raw footage into engaging visual content.</p>
+<div class="btns">
+<a class="btn gold" href="https://wa.me/919006608953" target="_blank" rel="noopener">Contact on WhatsApp</a>
+<a class="btn" href="mailto:abablu12345z@gmail.com">Send an Email</a>
+<a class="btn" href="https://www.linkedin.com/in/bablu-kumar-9ba34a436" target="_blank" rel="noopener">Connect on LinkedIn</a>
+<a class="btn" href="https://www.instagram.com/visua_lformstudio?bqrl=MWVpMGsweGhkY2R4Mg==" target="_blank" rel="noopener">Follow on Instagram</a>
 </div>
-<p class="info">Bablu Kumar · Patna, Bihar, India · abablu12345z@gmail.com · +91 9006608953</p>
-</div></div>
-</section>
+<div class="cinfo"><a href="https://wa.me/919006608953" target="_blank" rel="noopener">WhatsApp: +91 9006608953</a><a href="mailto:abablu12345z@gmail.com">abablu12345z@gmail.com</a></div>
+</div></section>
 </main>
-<footer>© <span id="yr"></span> Bablu Kumar. All rights reserved.</footer>
+
+<footer><div class="wrap">
+<div class="fgrid">
+<div><div class="logo">VISUAL<span>FORM</span> STUDIO</div><p>Premium video editing for creators, brands, and businesses worldwide.</p></div>
+<div class="flinks">
+<a href="https://www.instagram.com/visua_lformstudio?bqrl=MWVpMGsweGhkY2R4Mg==" target="_blank" rel="noopener">Instagram</a>
+<a href="https://www.linkedin.com/in/bablu-kumar-9ba34a436" target="_blank" rel="noopener">LinkedIn</a>
+<a href="https://wa.me/919006608953" target="_blank" rel="noopener">WhatsApp</a>
+<a href="mailto:abablu12345z@gmail.com">abablu12345z@gmail.com</a>
+</div></div>
+<p class="copy" style="max-width:none">© 2026 VISUALFORM STUDIO. All Rights Reserved.</p>
+</div></footer>
 
 <script>
-(function(){
-"use strict";
-var BASE="https://res.cloudinary.com/ms2bjc3r/video/upload/";
-var FILES=["v1794973211/1118_5","v1795586143/1124_1","v1794973239/1118_2","v1796496115/1204_1","v1794972957/1118","v1795346821/1122_1"];
-/* Cloudinary transcodes to H.264 + AAC in an MP4 container; no MOV fallback */
-function mp4(i){return BASE+"f_mp4,vc_h264,ac_aac/"+FILES[i]+".mp4"}
-function poster(i){return BASE+"so_0,f_jpg,w_540/"+FILES[i]+".jpg"}
-
-document.getElementById("yr").textContent=new Date().getFullYear();
-
-/* nav */
-var burger=document.getElementById("burger"),links=document.getElementById("links");
-burger.onclick=function(){var o=links.classList.toggle("open");burger.setAttribute("aria-expanded",o)};
-links.addEventListener("click",function(e){if(e.target.tagName==="A"){links.classList.remove("open");burger.setAttribute("aria-expanded","false")}});
-
-/* services */
-var P={
-a:'<path d="M4 6h16M4 12h10M4 18h16"/>',
-b:'<rect x="6" y="2" width="12" height="20" rx="3"/><circle cx="12" cy="18" r="1"/>',
-c:'<rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9l5 3-5 3z"/>',
-d:'<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/>',
-e:'<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/>',
-f:'<path d="M12 3l2.5 5.5L20 10l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-1.5z"/>'};
-var S=[["Short-Form Video Editing","a"],["Instagram Reels","b"],["YouTube Shorts","c"],["Talking-Head Videos","d"],["Educational Videos","e"],["Motion Graphics & Captions","f"]];
-document.getElementById("svc").innerHTML=S.map(function(s){return '<div class="card rv"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true">'+P[s[1]]+'</svg></div><h3>'+s[0]+'</h3></div>'}).join("");
-
-/* skills */
-document.getElementById("skillList").innerHTML=["Short-Form Editing","Hook-focused Editing","Motion Graphics","Captions & Subtitles","Sound Design","Storytelling","Social Media Content","AI-assisted Editing"].map(function(s){return '<span class="chip">'+s+'</span>'}).join("");
-
-/* shared video helpers */
-function status(box,msg,isErr,spin){
-  box.className="st on"+(isErr?" err":"");
-  box.innerHTML=(spin?'<div class="spin"></div>':'')+'<div>'+msg+'</div>';
-}
-function hide(box){box.className="st"}
-function errText(v,n){
-  var c=v.error?v.error.code:0;
-  var why={1:"playback aborted",2:"network error",3:"the browser could not decode the video",4:"the MP4 source could not be loaded (Cloudinary conversion failed or URL not found)"}[c]||"unknown error";
-  return "Video "+n+" could not play: "+why+".";
-}
-var all=[];
-function pauseOthers(cur){all.forEach(function(v){if(v!==cur&&!v.paused)v.pause()})}
-
-/* hero video */
-var hv=document.getElementById("heroVideo"),hs=document.getElementById("heroSt"),hp=document.getElementById("heroPlay"),hb=document.getElementById("heroSound");
-hv.poster=poster(0);hv.src=mp4(0);all.push(hv);
-hv.addEventListener("loadstart",function(){status(hs,"Loading video…",false,true)});
-hv.addEventListener("loadeddata",function(){hide(hs)});
-hv.addEventListener("playing",function(){hide(hs);hp.style.display="none"});
-hv.addEventListener("error",function(){hp.style.display="none";status(hs,errText(hv,1),true)});
-hv.addEventListener("play",function(){pauseOthers(hv)});
-var pr=hv.play();
-if(pr&&pr.catch)pr.catch(function(){hide(hs);if(!hv.error)hp.style.display="block"});
-hp.onclick=function(){hv.play().then(function(){hp.style.display="none"}).catch(function(){})};
-hb.onclick=function(){
-  hv.muted=!hv.muted;
-  hb.textContent=hv.muted?"🔇":"🔊";
-  hb.setAttribute("aria-pressed",String(!hv.muted));
-  hb.setAttribute("aria-label",hv.muted?"Turn sound on":"Mute sound");
-  if(hv.paused)hv.play().catch(function(){});
-};
-
-/* gallery */
-var g=document.getElementById("gallery");
-g.innerHTML=FILES.map(function(_,i){var n=i+1;return '<article class="proj rv"><div class="pv"><video controls playsinline preload="none" poster="'+poster(i)+'" data-i="'+i+'" aria-label="Video Project 0'+n+'"></video><div class="st"></div></div><div class="pi"><h3>Video Project 0'+n+'</h3><small>0'+n+'</small></div></article>'}).join("");
-var vids=[].slice.call(g.querySelectorAll("video"));
-vids.forEach(function(v){
-  var i=+v.dataset.i,n=i+1,box=v.nextElementSibling;all.push(v);
-  v.addEventListener("play",function(){pauseOthers(v)});
-  v.addEventListener("waiting",function(){status(box,"Loading…",false,true)});
-  v.addEventListener("loadstart",function(){if(v.getAttribute("src"))status(box,"Loading…",false,true)});
-  v.addEventListener("canplay",function(){hide(box)});
-  v.addEventListener("playing",function(){hide(box)});
-  v.addEventListener("error",function(){if(v.getAttribute("src"))status(box,errText(v,n),true)});
-});
-/* lazy attach sources when near viewport (preload=none keeps bandwidth low) */
-function attach(v){if(!v.getAttribute("src")){v.src=mp4(+v.dataset.i);v.preload="metadata"}}
-if("IntersectionObserver"in window){
-  var lo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){attach(e.target);lo.unobserve(e.target)}})},{rootMargin:"300px"});
-  vids.forEach(function(v){lo.observe(v)});
-}else vids.forEach(attach);
-
-/* reveal */
-var rv=[].slice.call(document.querySelectorAll(".rv"));
-if("IntersectionObserver"in window){
-  var ro=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");ro.unobserve(e.target)}})},{threshold:.12});
-  rv.forEach(function(el){ro.observe(el)});
-}else rv.forEach(function(el){el.classList.add("in")});
-})();
-</script>
-</body>
-</html>
+const LANDSCAPE=["https://res.cloudinary.com/ms2bjc3r/video/upload/v1796498726/1203_1.mov"];
+const VERTICAL=[
+"https://res.cloudinary.com/ms2bjc3r/video/upload/v1795586143/1124_1.mov",
+"https://res.cloudinary.com/ms2bjc3r/video/upload/v1796499485/1127_4.mov",
+"https://res.cloudinary.com/ms2bjc3r/video/upload/v1796496115/1204_1.mov",
+"https://res.cloudinary.com/ms2bjc3r/video/upload/v1794973211/1118_5.mov",
+"https://res.cloudinary.com/ms2bjc3r/video/upload/v1796499286/1128_1_1.mov",
+"https://res.cloudinary.com/ms2bjc3r/video/upload/v1794973190/1118_4.mov",
+"https://res.cloudinary.com/ms2bjc3r/video/upload/v1795346821/1122_1.mov",
+"https://res.cloudinary.com/ms2bjc3r/video/upload/v1794973239/1118_2.mov"];
+const failed=[];
+function card(url,label,tag,cls){
+  const el=document.createElement('article');el.className='vcard rv';
+  const mp4=url.replace('/upload/','/upload/f_mp4,vc_h264/'),poster=url.replace('/upload/','/upload/so_0,f_jpg/').replace(/\.mov$/,'.jpg');
+  el.innerHTML=`<div class="vbox ${cls}"><video controls playsinline preload="metadata" poster="${poster}" aria-label="${label}"><source src="${url}"><source src="${mp4}" type="video/mp4"></video><div class="vstate">LOADING…</div></div><div class="tag"><span>${label}</span><b>${tag}</b></div>`;
+  const v=el.querySelector('video'),s=el.querySelector('.vstate');
+  const ok=()=>s.classList.add('hide');
+  v.addEventListener('loadeddata',ok);v.addEventListener('canplay',ok);
+  v.addEventListener('play',()=>document.querySelectorAll('video').forEach(o=>{if(o!==v)o.pause()}));
+  v.querySelector('source:last-child').addEventListener('error',()=>{
+    failed.push(url);console.error('Video failed to load:',url);
+    s.className='vstate err';s.innerHTML=`<sp
