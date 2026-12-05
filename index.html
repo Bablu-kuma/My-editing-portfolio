@@ -128,9 +128,9 @@ footer p{color:var(--mute);font-size:14px;max-width:340px;margin-top:10px}
 .flinks a:hover{color:var(--gold)}
 .copy{margin-top:40px;font-size:12px;color:var(--mute);letter-spacing:.06em}
 /* reveal */
-.rv{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}
-.rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+.rv{transition:opacity .8s,transform .8s}
+.js .rv:not(.in){opacity:0;transform:translateY(22px)}
+@media(prefers-reduced-motion:reduce){.js .rv:not(.in),.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 
 /* --- v2 updates --- */
@@ -271,4 +271,4 @@ function card(url,label,tag,cls){
   v.addEventListener('play',()=>document.querySelectorAll('video').forEach(o=>{if(o!==v)o.pause()}));
   v.querySelector('source:last-child').addEventListener('error',()=>{
     failed.push(url);console.error('Video failed to load:',url);
-    s.className='vstate err';s.innerHTML=`<sp
+    s.className='vstate err';s.innerHTML=`<
