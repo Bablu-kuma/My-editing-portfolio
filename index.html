@@ -7,9 +7,9 @@
 <meta name="description" content="Premium video editing for AI agencies, creators, educators, personal brands and businesses worldwide. By Bablu Kumar.">
 <meta property="og:title" content="VISUALFORM STUDIO">
 <meta property="og:description" content="Your vision. Our visual craft.">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-:root{--k:#090909;--k2:#111;--g:#C9A45C;--w:#F5F2EB;--m:#999;--s:'Cormorant Garamond',Georgia,serif}
+:root{--k:#090909;--k2:#111;--g:#C9A45C;--w:#F5F2EB;--m:#999;--s:'Inter Tight',Arial,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{background:var(--k);color:var(--w);font:300 15px/1.75 Poppins,system-ui,sans-serif;overflow-x:hidden}
 h1,h2,h3{font-family:var(--s);font-weight:400;line-height:1.05}h1{font-size:clamp(3.2rem,8.5vw,7.5rem)}h2{font-size:clamp(2.4rem,5vw,4.2rem);margin-bottom:24px}h3{font-size:1.7rem}
@@ -52,6 +52,24 @@ footer{font-size:13px;border-top:1px solid #c9a45c33;padding-block:40px}
 .bar input{accent-color:var(--g);border:0;padding:0;background:none;flex:1;min-width:0}.bar .vol{flex:0 0 60px}
 .fail{position:absolute;inset:0;display:grid;place-content:center;gap:12px;text-align:center;background:var(--k2)}
 @media(max-width:800px){.bar .vol{display:none}}
+.tap{position:absolute;top:50%;left:50%;translate:-50% -50%;width:56px;height:56px;border-radius:50%;border:1px solid var(--g);background:#0008;color:var(--g);cursor:pointer}
+
+h1,h2,h3{font-weight:700;letter-spacing:-.035em;line-height:1}
+nav{inset:14px 0 auto;margin:auto;width:min(880px,94vw);border:1px solid #c9a45c55;border-radius:99px;padding:8px 8px 8px 22px}.btn{border-radius:99px}.cta{padding:8px 18px}
+.link{background:none;border:0;border-bottom:1px solid;color:inherit;font:400 14px Poppins,sans-serif;cursor:pointer;align-self:center}
+.hero{display:block;min-height:100svh;padding:104px 4vw 40px}.hero h1{font-size:clamp(2.6rem,6.2vw,7.4rem);text-align:center}h1 i{color:var(--g);font-style:normal}
+.panels{display:flex;gap:14px;align-items:flex-start;max-width:min(1200px,110svh);margin:30px auto}.panels figure{min-width:0}.panels video{width:100%;display:block;object-fit:contain;border-radius:8px;cursor:pointer}
+.head{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:end}.head h3{font-size:1.25rem;max-width:36ch;margin-bottom:8px}.head .row{margin:0}
+.marquee{overflow:hidden;background:var(--w);color:var(--k);padding:26px 0}.marquee div{display:flex;width:max-content;animation:m 30s linear infinite}.marquee b{font:700 1.5rem var(--s);margin-right:64px;white-space:nowrap}@keyframes m{to{translate:-50%}}
+.light{background:var(--w);color:var(--k)}.light p,.light .cap{color:#090909a8}.light .filters button{color:var(--k);border-color:#09090933;border-radius:99px}.light .filters [aria-pressed=true]{background:var(--k);color:var(--g)}.light .vid{color:var(--w)}
+.strip{display:flex;gap:22px;overflow-x:auto;padding:44px 0 24px;perspective:1400px;align-items:flex-start;scrollbar-width:thin}.strip figure{flex:none}.strip figure:nth-child(odd){transform:rotateY(5deg)}.strip figure:nth-child(even){transform:rotateY(-5deg) translateY(16px)}.strip figure:hover{transform:translateY(-8px);transition:.4s}.strip .vid{height:clamp(320px,52vh,440px);width:auto;max-width:none;border-radius:8px}.strip .vid.land{height:clamp(190px,42vh,400px)}.strip .cap{font:700 1.1rem var(--s)}.strip .soon{padding:16px}.strip .soon p{color:var(--m)}
+.number{display:grid;grid-template-columns:2fr 1fr;gap:6vw;align-items:center}.number strong{display:block;font:700 clamp(12rem,36vw,32rem)/.85 var(--s);letter-spacing:-.06em;color:transparent;background:radial-gradient(var(--g) 45%,#0000 50%) 0 0/6px 6px;-webkit-background-clip:text;background-clip:text}.number img{width:100%;border-radius:12px}
+.picker{position:relative;overflow:hidden;display:grid;grid-template-columns:1.4fr 1fr;gap:6vw;align-items:center}.picker>div:not(.blur){position:relative}.blur{position:absolute;inset:-60px;background:center/cover;filter:blur(60px) brightness(.3) grayscale(.6)}.picker h2{font-size:clamp(2.8rem,6.5vw,6rem);margin:12px 0}.gold{color:var(--g)!important}
+dl{display:grid;grid-template-columns:90px 1fr;gap:8px;margin-top:16px}dt{color:var(--m)}.picker .filters{margin-top:40px}
+.frame{padding:14px;background:linear-gradient(var(--g),var(--g)) 0 0,linear-gradient(var(--g),var(--g)) 100% 0,linear-gradient(var(--g),var(--g)) 0 100%,linear-gradient(var(--g),var(--g)) 100% 100%;background-size:34px 2px;background-repeat:no-repeat;justify-self:center}.frame img{display:block;max-width:100%;max-height:70vh}
+.swap{animation:sw .5s}@keyframes sw{from{opacity:0;translate:0 24px}}
+@media(max-width:800px){.number,.picker{grid-template-columns:1fr}.cta{display:none}.panels{flex-wrap:wrap;gap:8px}.panels figure:last-child{flex-basis:100%!important}.panels .cap{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.marquee div,.swap{animation:none}}
 </style>
 </head>
 <body>
@@ -81,42 +99,56 @@ const ITEMS=[
 const FILTERS=['All Projects','16:9 Landscape','9:16 Portrait','AI Agency','Talking Head','Educational','Real Estate','Gym & Fitness','Motion Graphics','AI Brand Videos'];
 const SERVICES=[['AI agency video editing','Polished content that presents your systems and expertise clearly.'],['Talking head editing','Tight cuts, captions and visuals that keep the speaker engaging.'],['Educational video editing','Structured edits that make lessons easier to follow.'],['Personal brand content','Consistent short-form videos that sound and look like you.'],['Real estate video editing','Presenter-led videos that bring properties and advice into focus.'],['Fitness and gym editing','Rhythmic edits that carry the energy of training.'],['AI-powered brand videos','AI-assisted visuals shaped into a brand story.'],['Motion graphics and visual storytelling','Animated type and graphics that make ideas visible.']];
 const STEPS=[['Understanding your vision','Understanding the brand, audience, references and objectives.'],['Creative editing','Transforming raw footage into engaging visual content.'],['Review and refinement','Making revisions and improving the final result.'],['Final delivery','Delivering polished videos ready for publishing.']];
-const NAV=[['Work','work'],['About','about'],['Services','services'],['Process','process'],['Contact','contact']];
+const NAV=[['Work','work'],['Services','services'],['Process','process'],['About','about'],['Contact','contact']];
 
 const urls=path=>{const f='v'+path,b=f.replace(/\.\w+$/,''),u=CL+'video/upload/';return{src:[u+'f_mp4,vc_h264,ac_aac,q_auto/'+b+'.mp4',u+f],poster:u+'so_1,w_720,q_auto/'+b+'.jpg'}};
 const net=navigator.connection||{};
 const saver=net.saveData||/2g|3g/.test(net.effectiveType||'');
-const quiet=()=>document.querySelectorAll('video').forEach(v=>{v.pause();v.muted=true});
+// Central playback controller: decides which videos play and which one has sound
+const ctl={seen:new Map(),audio:null,
+  select(v){ctl.audio=v;ctl.seen.forEach((_,o)=>o.muted=o!==v)},
+  play(v){v.muted=v!==ctl.audio;const p=v.play();p&&p.then(()=>v.block(false)).catch(e=>{
+    if(e.name!=='NotAllowedError')return;
+    if(!v.muted){v.muted=true;v.play().catch(()=>v.block(true))}else v.block(true)})},
+  run(){const max=saver?1:innerWidth<800?3:5,full=document.fullscreenElement;
+    const rank=([v,r])=>v===ctl.audio?r+1:r;
+    const go=document.hidden?[]:[...ctl.seen].filter(([v,r])=>v.getAttribute('src')&&!v.stopped&&(full?full.contains(v):r>=.25||v.webkitDisplayingFullscreen)).sort((a,b)=>rank(b)-rank(a)).slice(0,max).map(x=>x[0]);
+    ctl.seen.forEach((_,v)=>{if(!go.includes(v))v.pause();else if(v.paused)ctl.play(v)})}};
+['visibilitychange','fullscreenchange','pointerup'].forEach(n=>document.addEventListener(n,()=>ctl.run()));
 
 function Video({path,label,land,turn,active,setActive,onRatio}){
   const {src,poster}=urls(path),ref=React.useRef(),box=React.useRef();
   const [near,setNear]=useState(false),[n,setN]=useState(0),[playing,setPlaying]=useState(false),[muted,setMuted]=useState(true),[t,setT]=useState(0),[vol,setVol]=useState(1);
   const load=near||turn||active===path;
-  useEffect(()=>{const o=new IntersectionObserver(([e])=>{const v=ref.current;setNear(e.isIntersecting);
-    if(!e.isIntersecting&&v&&!document.fullscreenElement&&!v.webkitDisplayingFullscreen){v.pause();v.muted=true;if(v.dataset.used){delete v.dataset.used;v.load();setT(0)}}},{rootMargin:'100px'});
-    o.observe(box.current);return()=>o.disconnect()},[]);
-  useEffect(()=>{const v=ref.current;if(active!==path){v.pause();v.muted=true}},[active]);
+  const [blocked,setBlocked]=useState(false);
+  useEffect(()=>{const v=ref.current;v.defaultMuted=v.muted=true;v.block=setBlocked;ctl.seen.set(v,0);
+    const o=new IntersectionObserver(([e])=>{ctl.seen.set(v,e.isIntersecting?e.intersectionRatio:0);if(e.isIntersecting)setNear(true);else v.stopped=false;ctl.run()},{threshold:[0,.25,.5,.75,1]});
+    o.observe(box.current);return()=>{o.disconnect();ctl.seen.delete(v);if(ctl.audio===v)ctl.audio=null}},[]);
+  useEffect(()=>{if(active!==path)ref.current.muted=true},[active]);
+  useEffect(()=>{ctl.run()},[load,n]);
   useEffect(()=>()=>{const v=ref.current;if(v){v.pause();v.removeAttribute('src');v.load()}},[]);
+  function sound(){const v=ref.current;
+    if(ctl.audio===v){ctl.select(null);setActive(null)}else{v.stopped=false;v.volume=vol;ctl.select(v);setActive(path)}
+    ctl.play(v);ctl.run()}
   function toggle(){const v=ref.current;
-    if(active===path&&!v.paused){v.pause();return}
-    quiet();setActive(path);
-    v.muted=false;v.volume=vol;v.dataset.used=1;v.play().catch(()=>{})}
-  function mute(){const v=ref.current;if(v.paused||active!==path)return toggle();v.muted=!v.muted}
+    if(!v.paused){v.stopped=true;v.pause();return}
+    v.stopped=false;setBlocked(false);ctl.play(v)}
+  const mute=sound;
   function full(){const v=ref.current,b=box.current;
     if(document.fullscreenElement)document.exitFullscreen();
     else if(b.requestFullscreen)b.requestFullscreen();
     else if(v.webkitEnterFullscreen&&v.readyState)v.webkitEnterFullscreen();
     else toggle()}
-  const hover=on=>e=>{const v=ref.current;if(e.pointerType!=='mouse'||active||saver||!load)return;if(on){v.muted=true;v.dataset.used=1;v.play().catch(()=>{})}else v.pause()};
-  return html`<figure><div ref=${box} className=${'vid '+(land?'land':'')} onContextMenu=${e=>e.preventDefault()} onPointerEnter=${hover(true)} onPointerLeave=${hover(false)}>
-    <video ref=${ref} src=${load?src[n]:undefined} poster=${poster} preload=${load?'metadata':'none'} muted playsInline loop
-      controlsList="nodownload noremoteplayback" disablePictureInPicture disableRemotePlayback draggable="false" onClick=${toggle}
+  return html`<figure><div ref=${box} className=${'vid '+(land?'land':'')} onContextMenu=${e=>e.preventDefault()}>
+    <video ref=${ref} src=${load?src[n]:undefined} poster=${poster} preload=${near?'auto':load?'metadata':'none'} muted playsInline loop
+      controlsList="nodownload noremoteplayback" disablePictureInPicture disableRemotePlayback draggable="false" onClick=${sound} onCanPlay=${()=>ctl.run()}
       onLoadedMetadata=${e=>onRatio(path,e.target.videoWidth,e.target.videoHeight)}
-      onPlay=${()=>setPlaying(true)} onPause=${e=>{setPlaying(false);e.target.muted=true}}
+      onPlay=${()=>setPlaying(true)} onPause=${()=>setPlaying(false)}
       onVolumeChange=${e=>setMuted(e.target.muted)}
       onTimeUpdate=${e=>setT(e.target.currentTime/e.target.duration||0)}
       onError=${()=>load&&setN(n+1)}/>
     ${n>1&&html`<div className="fail">This video didn’t load.<button className="btn" onClick=${()=>setN(0)}>Try again</button></div>`}
+    ${blocked&&html`<button className="tap" onClick=${toggle} aria-label=${'Play '+label}>▶</button>`}
     <div className="bar">
       <button onClick=${toggle} aria-label=${(playing?'Pause ':'Play ')+label}>${playing?'❚❚':'▶'}</button>
       <input type="range" aria-label="Seek" min="0" max="1" step="0.001" value=${t} onChange=${e=>{const v=ref.current;if(v.duration){v.currentTime=e.target.value*v.duration;setT(+e.target.value)}}}/>
@@ -138,90 +170,10 @@ function Work(){
     return (list.length||soon)?html`<div className="cat"><h3>${land?'Landscape 16:9':'Portrait 9:16'}</h3><div className=${'grid '+(land?'wide':'')}>
       ${list.map(x=>html`<${Video} key=${x[0]} path=${x[0]} label=${x[1]} land=${land} turn=${ITEMS.indexOf(x)<count} active=${active} setActive=${setActive} onRatio=${onRatio}/>`)}
       ${soon&&html`<div className="vid soon"><h3>Coming Soon</h3><p>The next property story is on its way.</p></div>`}</div></div>`:null};
-  return html`<section id="work" className="alt"><h2>Selected work</h2>
-    <p>I help AI agencies, creators, educators, personal brands, and businesses transform raw footage into engaging, high-quality visual content.</p>
-    <div className="filters">${FILTERS.map(f=>html`<button key=${f} aria-pressed=${f===filter} onClick=${()=>{quiet();setActive(null);setFilter(f)}}>${f}</button>`)}</div>
-    ${group(true)}${group(false)}
-    ${filter===FILTERS[1]&&!ITEMS.some(([p])=>ratios[p])&&html`<p>No landscape videos detected.</p>`}</section>`;
-}
-
-function Contact(){
-  const [state,setState]=useState('idle'),[err,setErr]=useState('');
-  async function send(e){
-    e.preventDefault();const f=e.target,d=Object.fromEntries(new FormData(f));
-    if(d._honey)return;
-    if(!d.name.trim()||!/^\S+@\S+\.\S+$/.test(d.email)||!d.type||!d.details.trim()){setState('error');setErr('Add your name, a valid email, a project type and project details.');return}
-    setState('loading');
-    const c=new AbortController(),t=setTimeout(()=>c.abort(),15000);
-    try{
-      const r=await fetch(FORM_ENDPOINT,{method:'POST',signal:c.signal,headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({...d,_subject:'New project enquiry'})});
-      const j=await r.json();
-      if(!r.ok||String(j.success)!=='true')throw 0;
-      f.reset();setState('done');
-    }catch(x){setState('error');setErr('Your message wasn’t sent. Try again, or email '+EMAIL+'.')}
-    finally{clearTimeout(t)}
-  }
-  return html`<form onSubmit=${send} noValidate>
-  <label>Full name<input name="name" autoComplete="name" required/></label>
-  <label>Email address<input name="email" type="email" autoComplete="email" required/></label>
-  <label>Company or brand name (optional)<input name="company" autoComplete="organization"/></label>
-  <label>Type of project<select name="type" required><option value="">Select a project type</option>${SERVICES.map(s=>html`<option key=${s[0]}>${s[0]}</option>`)}<option>Something else</option></select></label>
-  <label>Project details<textarea name="details" rows="5" required/></label>
-  <input className="hp" name="_honey" tabIndex="-1" autoComplete="off" aria-hidden="true"/>
-  <button className="btn f" disabled=${state==='loading'}>${state==='loading'?'Sending…':'Send enquiry'}</button>
-  <div role="status" aria-live="polite">${state==='done'?'Enquiry sent. Thank you, Bablu will reply by email.':state==='error'?err:''}</div>
-  </form>`;
-}
-
-function App(){
-  const [open,setOpen]=useState(false);
-  useEffect(()=>{
-    if(!window.gsap||!window.ScrollTrigger||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-    gsap.registerPlugin(ScrollTrigger);
-    gsap.from('.in',{y:40,opacity:0,duration:1,stagger:.14,delay:1.2,ease:'power3.out'});
-    gsap.utils.toArray('.rv').forEach(el=>gsap.from(el,{y:30,opacity:0,duration:.9,scrollTrigger:{trigger:el,start:'top 90%',once:true}}));
-    gsap.utils.toArray('.par').forEach(el=>gsap.to(el,{y:-40,ease:'none',scrollTrigger:{trigger:el,scrub:true,start:'top 70%'}}));
-  },[]);
-  return html`<${React.Fragment}>
-  <nav><a className="logo" href="#home">VISUALFORM STUDIO</a>
-    <button className="burger" aria-expanded=${open} onClick=${()=>setOpen(!open)}>${open?'Close':'Menu'}</button>
-    <div className=${'links '+(open?'open':'')}>${NAV.map(([n,id])=>html`<a key=${id} href=${'#'+id} onClick=${()=>setOpen(false)}>${n}</a>`)}</div></nav>
-  <main>
-  <section className="hero" id="home"><div>
-    <h1 className="in">Your Vision.<br/>Our Visual Craft.</h1>
-    <p className="sub in">Premium video editing for creators, AI agencies, and brands that want to stand out.</p>
-    <p className="in">I’m Bablu Kumar, a video editor with 1+ years of experience helping creators, educators, personal brands, and businesses turn raw footage into engaging visual stories.</p>
-    <div className="row in"><a className="btn f" href="#work">Explore My Work</a><a className="btn" href="#contact">Contact Me</a></div>
-    <p className="in" style=${{marginTop:24,fontSize:13}}>Available for Worldwide Projects.</p></div>
-    <div className="ring in par"><img src=${PHOTO} alt="Bablu Kumar, video editor" fetchPriority="high"/></div></section>
-
-  <${Work}/>
-
-  <section id="about" className="two"><img className="port rv" src=${PHOTO} alt="Portrait of Bablu Kumar" loading="lazy"/>
-    <div className="rv"><h2>Behind Every Frame, There’s a Vision.</h2>
-    <p>I’m Bablu Kumar, a video editor with 1+ years of experience creating engaging and visually compelling content.</p>
-    <p>I specialize in short-form content, talking-head videos, educational videos, AI agency content, motion graphics, and brand storytelling.</p>
-    <p>My goal is simple: transform ordinary footage into impactful visual stories that capture attention and communicate ideas effectively.</p>
-    <p style=${{color:'var(--g)'}}>I work with AI agency owners, automation founders, talking head and educational creators, personal brands, business coaches, real estate brands and gyms.</p></div></section>
-
-  <section id="services" className="alt"><h2 className="rv">Services</h2><div className="list">${SERVICES.map(([t,d])=>html`<div className="rv" key=${t}><h3>${t}</h3><p>${d}</p></div>`)}</div></section>
-
-  <section className="stat"><strong className="rv">1+</strong><h3>1+ Years of Video Editing Experience</h3>
-    <p style=${{marginTop:32}}>Adobe Premiere Pro: Basic Knowledge<br/>Adobe After Effects: Basic Knowledge</p></section>
-
-  <section id="process" className="alt"><h2 className="rv">How we work</h2><div className="steps">${STEPS.map(([t,d],i)=>html`<div className="rv" key=${t}><span>0${i+1}</span><h3>${t}</h3><p>${d}</p></div>`)}</div></section>
-
-  <section id="contact" className="two" style=${{alignItems:'start'}}><div>
-    <h2>Have a Vision? Let’s Create Something Exceptional.</h2>
-    <p>Let’s collaborate and turn your ideas into engaging visual content.</p><p style=${{color:'var(--g)'}}>Let’s Discuss Your Project.</p>
-    <div className="row"><a className="btn" href=${'mailto:'+EMAIL}>Email me</a><a className="btn" href=${WA} target="_blank" rel="noopener">WhatsApp +91 9006608953</a></div>
-    <p>${EMAIL}</p></div><${Contact}/></section>
-  </main>
-  <footer><div className="logo">VISUALFORM STUDIO</div><p>Bablu Kumar, Video Editor & Visual Storyteller</p>
-    <div className="row"><a href="https://www.instagram.com/visua_lformstudio" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/bablu-kumar-9ba34a436" target="_blank" rel="noopener">LinkedIn</a><a href="#home">Back to top</a></div></footer>
-  </${React.Fragment}>`;
-}
-ReactDOM.createRoot(document.getElementById('root')).render(html`<${App}/>`);
-</script>
-</body>
-</html>
+  const [gallery,setGallery]=useState(false),[moving,setMoving]=useState(!matchMedia('(prefers-reduced-motion: reduce)').matches),rail=React.useRef(),hold=React.useRef(false);
+  useEffect(()=>{const h=e=>{ctl.select(null);setActive(null);setFilter(e.detail)};addEventListener('pick',h);return()=>removeEventListener('pick',h)},[]);
+  useEffect(()=>{if(!moving||gallery)return;let dir=1,x=rail.current.scrollLeft,id;const step=()=>{const el=rail.current;if(el){if(hold.current||active)x=el.scrollLeft;else{const end=el.scrollWidth-el.clientWidth;x+=dir*.6;if(x>=end)dir=-1;if(x<=0)dir=1;el.scrollLeft=x}}id=requestAnimationFrame(step)};step();return()=>cancelAnimationFrame(id)},[moving,gallery,active,filter]);
+  const list=ITEMS.filter(show),pause=v=>()=>hold.current=v;
+  return html`<section id="work" className="light">
+    <div className="head"><h2>Every frame here<br/>was edited by Bablu</h2><div className="row">
+      <button className="btn f" onClick=$
