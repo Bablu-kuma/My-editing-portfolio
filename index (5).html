@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VISUALFORM STUDIO | Video Editor Bablu Kumar</title>
+<meta name="description" content="Premium video editing for AI agencies, creators, educators, personal brands and businesses worldwide. By Bablu Kumar.">
+<meta property="og:title" content="VISUALFORM STUDIO">
+<meta property="og:description" content="Your vision. Our visual craft.">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--k:#090909;--k2:#111;--g:#C9A45C;--w:#F5F2EB;--m:#999;--s:'Inter Tight',Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--k);color:var(--w);font:300 15px/1.75 Poppins,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:var(--s);font-weight:400;line-height:1.05}h1{font-size:clamp(3.2rem,8.5vw,7.5rem)}h2{font-size:clamp(2.4rem,5vw,4.2rem);margin-bottom:24px}h3{font-size:1.7rem}
+a{color:inherit;text-decoration:none}p{color:var(--m);max-width:56ch}
+section,footer{padding:clamp(72px,10vw,140px) max(6vw,20px)}.alt{background:var(--k2)}
+nav{position:fixed;inset:0 0 auto;z-index:9;display:flex;justify-content:space-between;align-items:center;padding:18px max(6vw,20px);background:#090909ee;border-bottom:1px solid #c9a45c22}
+.logo{font:500 1.15rem var(--s);letter-spacing:.14em}.links{display:flex;gap:28px;font-size:13px}.links a:hover{color:var(--g)}
+.burger{display:none;background:none;border:0;color:var(--w);font:inherit;padding:8px}
+.btn{display:inline-block;border:1px solid var(--g);padding:13px 28px;font:400 14px Poppins,sans-serif;color:var(--w);background:none;cursor:pointer;transition:.3s}
+.btn:hover,.btn.f{background:var(--g);color:var(--k)}.btn:disabled{opacity:.6;cursor:wait}.row{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.hero{min-height:100svh;display:grid;grid-template-columns:1.3fr 1fr;gap:5vw;align-items:center;padding-top:120px;background:radial-gradient(circle at 78% 45%,#c9a45c1c,transparent 45%)}
+.hero .sub{color:var(--w);font-size:17px;margin:28px 0 12px}
+.ring{width:min(420px,78vw);aspect-ratio:1;border:1px solid var(--g);border-radius:50%;padding:14px;justify-self:center}
+.ring img,.port{width:100%;height:100%;object-fit:cover;object-position:top}.ring img{border-radius:50%}
+.cat{margin-top:88px;border-top:1px solid #c9a45c44;padding-top:28px}.cat>p{margin:8px 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr));gap:24px;align-items:start}
+.vid{position:relative;aspect-ratio:9/16;background:#161616;overflow:hidden;max-width:420px;width:100%}
+.vid img,.vid video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}.vid img{transition:transform .8s}.vid:hover img{transform:scale(1.04)}
+.play{position:absolute;inset:0;width:100%;background:linear-gradient(transparent 60%,#000b);border:0;color:var(--w);cursor:pointer;display:flex;align-items:flex-end;padding:20px;font:400 14px Poppins,sans-serif}
+.play b{position:absolute;top:50%;left:50%;translate:-50% -50%;width:64px;height:64px;border:1px solid var(--g);border-radius:50%;display:grid;place-items:center;background:#0008;color:var(--g)}
+.cap{font-size:13px;color:var(--m);margin-top:10px}.soon{display:grid;place-content:center;text-align:center;border:1px solid #c9a45c66}
+.two{display:grid;grid-template-columns:1fr 1.2fr;gap:7vw;align-items:center}.port{aspect-ratio:4/5;height:auto;border:1px solid #c9a45c66}.two p{margin-bottom:18px}
+.list>div{display:grid;grid-template-columns:1fr 1.2fr;gap:24px;padding:24px 0;border-bottom:1px solid #ffffff1c}.list h3{transition:.3s}.list>div:hover h3{color:var(--g);translate:8px}
+.stat{text-align:center}.stat strong{display:block;font:400 clamp(6rem,18vw,13rem)/1 var(--s);color:var(--g)}.stat p{margin:auto}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:30px}.steps>div{border-top:1px solid var(--g);padding-top:20px}.steps span{color:var(--g);font:2rem var(--s)}
+form{display:grid;gap:18px}label{font-size:13px;display:grid;gap:6px}input,select,textarea{width:100%;background:var(--k);color:var(--w);border:0;border-bottom:1px solid #555;padding:12px;font:300 16px Poppins,sans-serif}
+:focus-visible{outline:2px solid var(--g);outline-offset:2px}.hp{position:absolute;left:-9999px}
+#load{position:fixed;inset:0;z-index:20;background:var(--k);display:grid;place-content:center;animation:out .5s 1.1s forwards}
+@keyframes out{to{opacity:0;visibility:hidden}}
+footer{font-size:13px;border-top:1px solid #c9a45c33;padding-block:40px}
+@media(max-width:800px){.hero,.two,.list>div{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.burger{display:block}.links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--k);flex-direction:column;padding:24px;font-size:16px}.links.open{display:flex}.grid{justify-items:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#load{display:none}}
+
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}.filters button{background:none;border:1px solid #ffffff2a;color:var(--w);padding:9px 14px;font:300 12px Poppins,sans-serif;cursor:pointer}.filters [aria-pressed=true]{background:var(--g);color:var(--k);border-color:var(--g)}
+.cat{margin-top:56px}.cat h3{margin-bottom:24px}.grid.wide{grid-template-columns:repeat(auto-fill,minmax(min(460px,100%),1fr))}
+.vid.land{aspect-ratio:16/9;max-width:none}.vid video{object-fit:contain;-webkit-touch-callout:none;cursor:pointer}
+.vid:fullscreen{aspect-ratio:auto;max-width:none;width:100%;height:100%}
+.bar{position:absolute;inset:auto 0 0;display:flex;align-items:center;gap:4px;padding:6px;background:#000b}
+.bar button{background:none;border:0;color:var(--g);min-width:36px;height:36px;cursor:pointer}
+.bar input{accent-color:var(--g);border:0;padding:0;background:none;flex:1;min-width:0}.bar .vol{flex:0 0 60px}
+.fail{position:absolute;inset:0;display:grid;place-content:center;gap:12px;text-align:center;background:var(--k2)}
+@media(max-width:800px){.bar .vol{display:none}}
+.tap{position:absolute;top:50%;left:50%;translate:-50% -50%;width:56px;height:56px;border-radius:50%;border:1px solid var(--g);background:#0008;color:var(--g);cursor:pointer}
+
+h1,h2,h3{font-weight:700;letter-spacing:-.035em;line-height:1}
+nav{inset:14px 0 auto;margin:auto;width:min(880px,94vw);border:1px solid #c9a45c55;border-radius:99px;padding:8px 8px 8px 22px}.btn{border-radius:99px}.cta{padding:8px 18px}
+.link{background:none;border:0;border-bottom:1px solid;color:inherit;font:400 14px Poppins,sans-serif;cursor:pointer;align-self:center}
+.hero{display:block;min-height:100svh;padding:104px 4vw 40px}.hero h1{font-size:clamp(2.6rem,6.2vw,7.4rem);text-align:center}h1 i{color:var(--g);font-style:normal}
+.panels{display:flex;gap:14px;align-items:flex-start;max-width:min(1200px,110svh);margin:30px auto}.panels figure{min-width:0}.panels video{width:100%;display:block;object-fit:contain;border-radius:8px;cursor:pointer}
+.head{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:end}.head h3{font-size:1.25rem;max-width:36ch;margin-bottom:8px}.head .row{margin:0}
+.marquee{overflow:hidden;background:var(--w);color:var(--k);padding:26px 0}.marquee div{display:flex;width:max-content;animation:m 30s linear infinite}.marquee b{font:700 1.5rem var(--s);margin-right:64px;white-space:nowrap}@keyframes m{to{translate:-50%}}
+.light{background:var(--w);color:var(--k)}.light p,.light .cap{color:#090909a8}.light .filters button{color:var(--k);border-color:#09090933;border-radius:99px}.light .filters [aria-pressed=true]{background:var(--k);color:var(--g)}.light .vid{color:var(--w)}
+.strip{display:flex;gap:22px;overflow-x:auto;padding:44px 0 24px;perspective:1400px;align-items:flex-start;scrollbar-width:thin}.strip figure{flex:none}.strip figure:nth-child(odd){transform:rotateY(5deg)}.strip figure:nth-child(even){transform:rotateY(-5deg) translateY(16px)}.strip figure:hover{transform:translateY(-8px);transition:.4s}.strip .vid{height:clamp(320px,52vh,440px);width:auto;max-width:none;border-radius:8px}.strip .vid.land{height:clamp(190px,42vh,400px)}.strip .cap{font:700 1.1rem var(--s)}.strip .soon{padding:16px}.strip .soon p{color:var(--m)}
+.number{display:grid;grid-template-columns:2fr 1fr;gap:6vw;align-items:center}.number strong{display:block;font:700 clamp(12rem,36vw,32rem)/.85 var(--s);letter-spacing:-.06em;color:transparent;background:radial-gradient(var(--g) 45%,#0000 50%) 0 0/6px 6px;-webkit-background-clip:text;background-clip:text}.number img{width:100%;border-radius:12px}
+.picker{position:relative;overflow:hidden;display:grid;grid-template-columns:1.4fr 1fr;gap:6vw;align-items:center}.picker>div:not(.blur){position:relative}.blur{position:absolute;inset:-60px;background:center/cover;filter:blur(60px) brightness(.3) grayscale(.6)}.picker h2{font-size:clamp(2.8rem,6.5vw,6rem);margin:12px 0}.gold{color:var(--g)!important}
+dl{display:grid;grid-template-columns:90px 1fr;gap:8px;margin-top:16px}dt{color:var(--m)}.picker .filters{margin-top:40px}
+.frame{padding:14px;background:linear-gradient(var(--g),var(--g)) 0 0,linear-gradient(var(--g),var(--g)) 100% 0,linear-gradient(var(--g),var(--g)) 0 100%,linear-gradient(var(--g),var(--g)) 100% 100%;background-size:34px 2px;background-repeat:no-repeat;justify-self:center}.frame img{display:block;max-width:100%;max-height:70vh}
+.swap{animation:sw .5s}@keyframes sw{from{opacity:0;translate:0 24px}}
+@media(max-width:800px){.number,.picker{grid-template-columns:1fr}.cta{display:none}.panels{flex-wrap:wrap;gap:8px}.panels figure:last-child{flex-basis:100%!important}.panels .cap{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.marquee div,.swap{animation:none}}
+</style>
+</head>
+<body>
+<div id="load"><span class="logo">VISUALFORM STUDIO</span></div>
+<div id="root"></div>
+<noscript><p style="padding:40px">Please enable JavaScript, or email abablu12345z@gmail.com.</p></noscript>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/htm/3.1.1/htm.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+// EDIT FORM SERVICE HERE (FormSubmit needs a one-time activation email)
+const FORM_ENDPOINT='https://formsubmit.co/ajax/abablu12345z@gmail.com';
+const EMAIL='abablu12345z@gmail.com', WA='https://wa.me/919006608953';
+const html=htm.bind(React.createElement), {useState,useEffect}=React;
+const CL='https://res.cloudinary.com/jzqorb2e/';
+const PHOTO=CL+'image/upload/f_auto,q_auto,w_900/v1798092796/1000035751.png';
+// path, label, filter tags (edit tags to match each video)
+const A='AI Agency,Talking Head,Educational';
+const ITEMS=[
+...['1798291633/VID-20261201-WA0001.mp4','1798293077/1127_4.mov','1798331503/1227.mov','1798105801/portfolio_2.mov','1798094565/Week_8_Reel_3_v4.mp4','1798292280/1018_2.mov','1798106004/1112_2.mov'].map((p,i)=>[p,'Creator and brand edit '+(i+1),A]),
+['1798293600/1203_1.mov','Motion graphics','Motion Graphics','p'],
+['1798331504/1227_2.mov','Real estate','Real Estate,Talking Head'],
+...['1798333001/1227_10.mov','1798332988/1227_4.mov','1798332243/1227_9.mov','1798332263/1227_6.mov','1798332236/1227_7.mov'].map((p,i)=>[p,'Gym and fitness '+(i+1),'Gym & Fitness']),
+['1798332860/1227_5.mov','AI brand video','AI Brand Videos']];
+const FILTERS=['All Projects','16:9 Landscape','9:16 Portrait','AI Agency','Talking Head','Educational','Real Estate','Gym & Fitness','Motion Graphics','AI Brand Videos'];
+const SERVICES=[['AI agency video editing','Polished content that presents your systems and expertise clearly.'],['Talking head editing','Tight cuts, captions and visuals that keep the speaker engaging.'],['Educational video editing','Structured edits that make lessons easier to follow.'],['Personal brand content','Consistent short-form videos that sound and look like you.'],['Real estate video editing','Presenter-led videos that bring properties and advice into focus.'],['Fitness and gym editing','Rhythmic edits that carry the energy of training.'],['AI-powered brand videos','AI-assisted visuals shaped into a brand story.'],['Motion graphics and visual storytelling','Animated type and graphics that make ideas visible.']];
+const STEPS=[['Understanding your vision','Understanding the brand, audience, references and objectives.'],['Creative editing','Transforming raw footage into engaging visual content.'],['Review and refinement','Making revisions and improving the final result.'],['Final delivery','Delivering polished videos ready for publishing.']];
+const NAV=[['Work','work'],['Services','services'],['Process','process'],['About','about'],['Contact','contact']];
+
+const urls=path=>{const f='v'+path,b=f.replace(/\.\w+$/,''),u=CL+'video/upload/';return{src:[u+'f_mp4,vc_h264,ac_aac,q_auto/'+b+'.mp4',u+f],poster:u+'so_1,w_720,q_auto/'+b+'.jpg'}};
+const net=navigator.connection||{};
+const saver=net.saveData||/2g|3g/.test(net.effectiveType||'');
+// Central playback controller: decides which videos play and which one has sound
+const ctl={seen:new Map(),audio:null,
+  select(v){ctl.audio=v;ctl.seen.forEach((_,o)=>o.muted=o!==v)},
+  play(v){v.muted=v!==ctl.audio;const p=v.play();p&&p.then(()=>v.block(false)).catch(e=>{
+    if(e.name!=='NotAllowedError')return;
+    if(!v.muted){v.muted=true;v.play().catch(()=>v.block(true))}else v.block(true)})},
+  run(){const max=saver?1:innerWidth<800?3:5,full=document.fullscreenElement;
+    const rank=([v,r])=>v===ctl.audio?r+1:r;
+    const go=document.hidden?[]:[...ctl.seen].filter(([v,r])=>v.getAttribute('src')&&!v.stopped&&(full?full.contains(v):r>=.25||v.webkitDisplayingFullscreen)).sort((a,b)=>rank(b)-rank(a)).slice(0,max).map(x=>x[0]);
+    ctl.seen.forEach((_,v)=>{if(!go.includes(v))v.pause();else if(v.paused)ctl.play(v)})}};
+['visibilitychange','fullscreenchange','pointerup'].forEach(n=>document.addEventListener(n,()=>ctl.run()));
+
+function Video({path,label,land,turn,active,setActive,onRatio}){
+  const {src,poster}=urls(path),ref=React.useRef(),box=React.useRef();
+  const [near,setNear]=useState(false),[n,setN]=useState(0),[playing,setPlaying]=useState(false),[muted,setMuted]=useState(true),[t,setT]=useState(0),[vol,setVol]=useState(1);
+  const load=near||turn||active===path;
+  const [blocked,setBlocked]=useState(false);
+  useEffect(()=>{const v=ref.current;v.defaultMuted=v.muted=true;v.block=setBlocked;ctl.seen.set(v,0);
+    const o=new IntersectionObserver(([e])=>{ctl.seen.set(v,e.isIntersecting?e.intersectionRatio:0);if(e.isIntersecting)setNear(true);else v.stopped=false;ctl.run()},{threshold:[0,.25,.5,.75,1]});
+    o.observe(box.current);return()=>{o.disconnect();ctl.seen.delete(v);if(ctl.audio===v)ctl.audio=null}},[]);
+  useEffect(()=>{if(active!==path)ref.current.muted=true},[active]);
+  useEffect(()=>{ctl.run()},[load,n]);
+  useEffect(()=>()=>{const v=ref.current;if(v){v.pause();v.removeAttribute('src');v.load()}},[]);
+  function sound(){const v=ref.current;
+    if(ctl.audio===v){ctl.select(null);setActive(null)}else{v.stopped=false;v.volume=vol;ctl.select(v);setActive(path)}
+    ctl.play(v);ctl.run()}
+  function toggle(){const v=ref.current;
+    if(!v.paused){v.stopped=true;v.pause();return}
+    v.stopped=false;setBlocked(false);ctl.play(v)}
+  const mute=sound;
+  function full(){const v=ref.current,b=box.current;
+    if(document.fullscreenElement)document.exitFullscreen();
+    else if(b.requestFullscreen)b.requestFullscreen();
+    else if(v.webkitEnterFullscreen&&v.readyState)v.webkitEnterFullscreen();
+    else toggle()}
+  return html`<figure><div ref=${box} className=${'vid '+(land?'land':'')} onContextMenu=${e=>e.preventDefault()}>
+    <video ref=${ref} src=${load?src[n]:undefined} poster=${poster} preload=${near?'auto':load?'metadata':'none'} muted playsInline loop
+      controlsList="nodownload noremoteplayback" disablePictureInPicture disableRemotePlayback draggable="false" onClick=${sound} onCanPlay=${()=>ctl.run()}
+      onLoadedMetadata=${e=>onRatio(path,e.target.videoWidth,e.target.videoHeight)}
+      onPlay=${()=>setPlaying(true)} onPause=${()=>setPlaying(false)}
+      onVolumeChange=${e=>setMuted(e.target.muted)}
+      onTimeUpdate=${e=>setT(e.target.currentTime/e.target.duration||0)}
+      onError=${()=>load&&setN(n+1)}/>
+    ${n>1&&html`<div className="fail">This video didn’t load.<button className="btn" onClick=${()=>setN(0)}>Try again</button></div>`}
+    ${blocked&&html`<button className="tap" onClick=${toggle} aria-label=${'Play '+label}>▶</button>`}
+    <div className="bar">
+      <button onClick=${toggle} aria-label=${(playing?'Pause ':'Play ')+label}>${playing?'❚❚':'▶'}</button>
+      <input type="range" aria-label="Seek" min="0" max="1" step="0.001" value=${t} onChange=${e=>{const v=ref.current;if(v.duration){v.currentTime=e.target.value*v.duration;setT(+e.target.value)}}}/>
+      <button onClick=${mute} aria-label=${muted?'Unmute':'Mute'}>${muted?'🔇':'🔊'}</button>
+      <input className="vol" type="range" aria-label="Volume" min="0" max="1" step="0.05" value=${vol} onChange=${e=>{const x=+e.target.value;setVol(x);ref.current.volume=x}}/>
+      <button onClick=${full} aria-label="Full screen">⛶</button>
+    </div></div><figcaption className="cap">${label}</figcaption></figure>`;
+}
+
+function Work(){
+  const [filter,setFilter]=useState(FILTERS[0]),[active,setActive]=useState(null),[ratios,setRatios]=useState({}),[count,setCount]=useState(0);
+  const onRatio=(p,w,h)=>{if(w&&h)setRatios(r=>r[p]===(w>h)?r:{...r,[p]:w>h})};
+  useEffect(()=>{ITEMS.forEach(([p])=>{const i=new Image();i.onload=()=>onRatio(p,i.naturalWidth,i.naturalHeight);i.src=urls(p).poster})},[]);
+  useEffect(()=>{if(saver||count>=ITEMS.length)return;const id=setTimeout(()=>setCount(count+1),800);return()=>clearTimeout(id)},[count]);
+  useEffect(()=>{window.ScrollTrigger&&ScrollTrigger.refresh()},[ratios,filter]);
+  const show=([p,,tags])=>filter===FILTERS[0]||(filter===FILTERS[1]?ratios[p]===true:filter===FILTERS[2]?!ratios[p]:tags.split(',').includes(filter));
+  const group=land=>{const list=ITEMS.filter((x,i)=>show(x)&&!!ratios[x[0]]===land);
+    const soon=!land&&(filter===FILTERS[0]||filter==='Real Estate');
+    return (list.length||soon)?html`<div className="cat"><h3>${land?'Landscape 16:9':'Portrait 9:16'}</h3><div className=${'grid '+(land?'wide':'')}>
+      ${list.map(x=>html`<${Video} key=${x[0]} path=${x[0]} label=${x[1]} land=${land} turn=${ITEMS.indexOf(x)<count} active=${active} setActive=${setActive} onRatio=${onRatio}/>`)}
+      ${soon&&html`<div className="vid soon"><h3>Coming Soon</h3><p>The next property story is on its way.</p></div>`}</div></div>`:null};
+  const [gallery,setGallery]=useState(false),[moving,setMoving]=useState(!matchMedia('(prefers-reduced-motion: reduce)').matches),rail=React.useRef(),hold=React.useRef(false);
+  useEffect(()=>{const h=e=>{ctl.select(null);setActive(null);setFilter(e.detail)};addEventListener('pick',h);return()=>removeEventListener('pick',h)},[]);
+  useEffect(()=>{if(!moving||gallery)return;let dir=1,x=rail.current.scrollLeft,id;const step=()=>{const el=rail.current;if(el){if(hold.current||active)x=el.scrollLeft;else{const end=el.scrollWidth-el.clientWidth;x+=dir*.6;if(x>=end)dir=-1;if(x<=0)dir=1;el.scrollLeft=x}}id=requestAnimationFrame(step)};step();return()=>cancelAnimationFrame(id)},[moving,gallery,active,filter]);
+  const list=ITEMS.filter(show),pause=v=>()=>hold.current=v;
+  return html`<section id="work" className="light">
+    <div className="head"><h2>Every frame here<br/>was edited by Bablu</h2><div className="row">
+      <button className="btn f" onClick=${()=>setGallery(!gallery)}>${gallery?'View as moving strip':'View 16:9 and 9:16 galleries'}</button>
+      ${!gallery&&html`<button className="link" onClick=${()=>setMoving(!moving)}>${moving?'Pause the strip':'Move the strip'}</button>`}</div></div>
+    <div className="filters">${FILTERS.map(f=>html`<button key=${f} aria-pressed=${f===filter} onClick=${()=>{ctl.select(null);setActive(null);setFilter(f)}}>${f}</button>`)}</div>
+    ${gallery?html`<${React.Fragment}>${group(true)}${group(false)}</${React.Fragment}>`
+    :html`<div className="strip" ref=${rail} onPointerEnter=${pause(true)} onPointerLeave=${pause(false)} onTouchStart=${pause(true)} onTouchEnd=${pause(false)}>
+      ${list.map(x=>html`<${Video} key=${x[0]} path=${x[0]} label=${x[1]} land=${!!ratios[x[0]]} turn=${ITEMS.indexOf(x)<count} active=${active} setActive=${setActive} onRatio=${onRatio}/>`)}
+      ${(filter===FILTERS[0]||filter==='Real Estate')&&html`<figure><div className="vid soon"><h3>Coming Soon</h3><p>The next property story.</p></div><figcaption className="cap">Real estate</figcaption></figure>`}</div>`}
+    </section>`;
+}
+
+function Peek({i}){
+  const [path,label]=ITEMS[i],{src,poster}=urls(path),ref=React.useRef(),[n,setN]=useState(0),[r,setR]=useState(9/16);
+  useEffect(()=>{const v=ref.current;v.muted=true;v.block=()=>{};ctl.seen.set(v,0);const o=new IntersectionObserver(([e])=>{ctl.seen.set(v,e.intersectionRatio);ctl.run()},{threshold:[0,.25,.75]});o.observe(v);return()=>{o.disconnect();ctl.seen.delete(v)}},[]);
+  return html`<figure style=${{flex:r+' 1 0'}}><video ref=${ref} style=${{aspectRatio:r}} src=${src[n]} poster=${poster} muted loop playsInline preload="auto" aria-label=${label}
+    onContextMenu=${e=>e.preventDefault()} controlsList="nodownload" onLoadedMetadata=${e=>setR(e.target.videoWidth/e.target.videoHeight)} onCanPlay=${()=>ctl.run()} onError=${()=>n<1&&setN(1)}
+    onClick=${e=>{const v=e.target;ctl.select(ctl.audio===v?null:v);ctl.play(v);ctl.run()}}/><figcaption className="cap">${label}. Tap for sound</figcaption></figure>`;
+}
+
+const PICKS=[[0,'AI agencies and automation founders','AI Agency'],[1,'Talking head creators','Talking Head'],[2,'Educators and coaches','Educational'],[3,'Personal brands','All Projects'],[8,'Real estate brands','Real Estate'],[9,'Gyms and fitness brands','Gym & Fitness'],[14,'Brands exploring AI video','AI Brand Videos'],[7,'Ideas that need to be seen','Motion Graphics']];
+const go=id=>document.getElementById(id).scrollIntoView({behavior:'smooth'});
+function Picker(){
+  const [k,setK]=useState(0),[i,who,f]=PICKS[k],img=urls(ITEMS[i][0]).poster,[title,desc]=SERVICES[k];
+  return html`<section id="services" className="picker"><div className="blur" style=${{backgroundImage:'url('+img+')'}}/>
+    <div><p>What do you need made?</p><h2 key=${k} className="swap">${title}</h2><p className="gold">For ${who.toLowerCase()}</p>
+    <dl><dt>You send</dt><dd>Your raw footage and references</dd><dt>You get</dt><dd>${desc}</dd></dl>
+    <div className="row"><button className="btn f" onClick=${()=>{dispatchEvent(new CustomEvent('pick',{detail:f}));go('work')}}>Watch the work</button>
+    <button className="link" onClick=${()=>{document.querySelector('select[name=type]').value=title;go('contact')}}>Order one like this</button></div>
+    <div className="filters">${SERVICES.map((x,n)=>html`<button key=${n} aria-pressed=${n===k} onClick=${()=>setK(n)}>${x[0]}</button>`)}</div></div>
+    <div className="frame"><img key=${img} className="swap" src=${img} alt=${title+' example frame'}/></div></section>`;
+}
+
+function Contact(){
+  const [state,setState]=useState('idle'),[err,setErr]=useState('');
+  async function send(e){
+    e.preventDefault();const f=e.target,d=Object.fromEntries(new FormData(f));
+    if(d._honey)return;
+    if(!d.name.trim()||!/^\S+@\S+\.\S+$/.test(d.email)||!d.type||!d.details.trim()){setState('error');setErr('Add your name, a valid email, a project type and project details.');return}
+    setState('loading');
+    const c=new AbortController(),t=setTimeout(()=>c.abort(),15000);
+    try{
+      const r=await fetch(FORM_ENDPOINT,{method:'POST',signal:c.signal,headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({...d,_subject:'New project enquiry'})});
+      const j=await r.json();
+      if(!r.ok||String(j.success)!=='true')throw 0;
+      f.reset();setState('done');
+    }catch(x){setState('error');setErr('Your message wasn’t sent. Try again, or email '+EMAIL+'.')}
+    finally{clearTimeout(t)}
+  }
+  return html`<form onSubmit=${send} noValidate>
+  <label>Full name<input name="name" autoComplete="name" required/></label>
+  <label>Email address<input name="email" type="email" autoComplete="email" required/></label>
+  <label>Company or brand name (optional)<input name="company" autoComplete="organization"/></label>
+  <label>Type of project<select name="type" required><option value="">Select a project type</option>${SERVICES.map(s=>html`<option key=${s[0]}>${s[0]}</option>`)}<option>Something else</option></select></label>
+  <label>Project details<textarea name="details" rows="5" required/></label>
+  <input className="hp" name="_honey" tabIndex="-1" autoComplete="off" aria-hidden="true"/>
+  <button className="btn f" disabled=${state==='loading'}>${state==='loading'?'Sending…':'Send enquiry'}</button>
+  <div role="status" aria-live="polite">${state==='done'?'Enquiry sent. Thank you, Bablu will reply by email.':state==='error'?err:''}</div>
+  </form>`;
+}
+
+function App(){
+  const [open,setOpen]=useState(false);
+  useEffect(()=>{
+    if(!window.gsap||!window.ScrollTrigger||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    gsap.registerPlugin(ScrollTrigger);
+    gsap.from('.in',{y:40,opacity:0,duration:1,stagger:.14,delay:1.2,ease:'power3.out'});
+    gsap.utils.toArray('.rv').forEach(el=>gsap.from(el,{y:30,opacity:0,duration:.9,scrollTrigger:{trigger:el,start:'top 90%',once:true}}));
+    gsap.utils.toArray('.par').forEach(el=>gsap.to(el,{y:-40,ease:'none',scrollTrigger:{trigger:el,scrub:true,start:'top 70%'}}));
+  },[]);
+  return html`<${React.Fragment}>
+  <nav><a className="logo" href="#home">VISUALFORM STUDIO</a>
+    <button className="burger" aria-expanded=${open} onClick=${()=>setOpen(!open)}>${open?'Close':'Menu'}</button>
+    <div className=${'links '+(open?'open':'')}>${NAV.map(([n,id])=>html`<a key=${id} href=${'#'+id} onClick=${()=>setOpen(false)}>${n}</a>`)}</div><a className="btn f cta" href="#contact">Let’s talk</a></nav>
+  <main>
+  <section className="hero" id="home">
+    <h1 className="in">Your Vision<i>.</i> Our Visual Craft<i>.</i></h1>
+    <div className="panels in"><${Peek} i=${0}/><${Peek} i=${1}/><${Peek} i=${2}/></div>
+    <div className="head in"><div><h3>Premium video editing for creators, AI agencies, and brands that want to stand out.</h3>
+      <p>I’m Bablu Kumar, a video editor with 1+ years of experience helping creators, educators, personal brands, and businesses turn raw footage into engaging visual stories. Available for Worldwide Projects.</p></div>
+      <div className="row"><a className="btn f" href="#contact">Contact Me</a><a className="link" href="#work">Explore My Work</a></div></div></section>
+  <div className="marquee"><div>${[0,1].map(n=>html`<span key=${n} aria-hidden=${n===1}>${['AI agencies','Creators','Educators','Personal brands','Business coaches','Real estate','Fitness and gyms'].map(x=>html`<b key=${x}>${x}</b>`)}</span>`)}</div></div>
+
+  <${Work}/>
+
+  <section className="number"><div><strong className="par">1+</strong><h2 className="rv">1+ Years of Video Editing Experience</h2><p>Adobe Premiere Pro: Basic Knowledge<br/>Adobe After Effects: Basic Knowledge</p></div>
+    <img className="rv par" loading="lazy" alt="Motion graphics frame" src=${urls(ITEMS[7][0]).poster}/></section>
+
+  <${Picker}/>
+
+  <section id="process" className="alt"><h2 className="rv">How we work</h2><div className="steps">${STEPS.map(([t,d],i)=>html`<div className="rv" key=${t}><span>0${i+1}</span><h3>${t}</h3><p>${d}</p></div>`)}</div></section>
+
+  <section id="about" className="two light"><img className="port rv" src=${PHOTO} alt="Portrait of Bablu Kumar" loading="lazy"/>
+    <div className="rv"><h2>Behind Every Frame, There’s a Vision.</h2>
+    <p>I’m Bablu Kumar, a video editor with 1+ years of experience creating engaging and visually compelling content.</p>
+    <p>I specialize in short-form content, talking-head videos, educational videos, AI agency content, motion graphics, and brand storytelling.</p>
+    <p>My goal is simple: transform ordinary footage into impactful visual stories that capture attention and communicate ideas effectively.</p></div></section>
+
+  <section id="contact" className="two" style=${{alignItems:'start'}}><div>
+    <h2>Have a Vision? Let’s Create Something Exceptional.</h2>
+    <p>Let’s collaborate and turn your ideas into engaging visual content.</p><p style=${{color:'var(--g)'}}>Let’s Discuss Your Project.</p>
+    <div className="row"><a className="btn" href=${'mailto:'+EMAIL}>Email me</a><a className="btn" href=${WA} target="_blank" rel="noopener">WhatsApp +91 9006608953</a></div>
+    <p>${EMAIL}</p></div><${Contact}/></section>
+  </main>
+  <footer><div className="logo">VISUALFORM STUDIO</div><p>Bablu Kumar, Video Editor & Visual Storyteller</p>
+    <div className="row"><a href="https://www.instagram.com/visua_lformstudio" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/bablu-kumar-9ba34a436" target="_blank" rel="noopener">LinkedIn</a><a href="#home">Back to top</a></div></footer>
+  </${React.Fragment}>`;
+}
+ReactDOM.createRoot(document.getElementById('root')).render(html`<${App}/>`);
+</script>
+</body>
+</html>
